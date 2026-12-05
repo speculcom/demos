@@ -162,7 +162,25 @@
 <p class="u26-note">Fifteen run embedded or hosted here; 360 link back to the author or the official page. Repos or pages with no declared licence are linked only, never fully copied.</p>
 </div></section>
 <section class="u26-section"><div class="container">
-<div class="u26-grid"><article class="u26-card" id="demos-genie-4">
+<div class="u26-grid"><article class="u26-card" id="demos-tinyrealm-45m">
+    <div class="u26-meta"><span class="u26-badge">2026-12-02</span><span class="u26-tag">World model / browser</span></div>
+    <h2>TinyRealm-45M: an open world model you can fly in a browser</h2>
+    <p class="u26-p">Udgam Labs released TinyRealm-45M on 2 December: a ~45M-parameter world model shipping four flyable worlds in one 92.4MB ONNX file, generating 256×256 frames at about 20 fps through WebGPU in desktop Chrome/Edge, fully offline and under Apache-2.0. A browser demo is available on the official project page.</p>
+    <dl class="u26-dl"><dt>Params</dt><dd>世界模型 44.93M + 解码器 0.68M</dd><dt>Form</dt><dd>单个 92.4MB ONNX；4 个固定世界</dd><dt>Runtime</dt><dd>桌面 Chrome / Edge + WebGPU；约 20 fps；约 118MB 下载</dd><dt>Licence</dt><dd>Apache-2.0；代码与权重开放</dd><dt>Control fidelity</dt><dd>作者自测：按键识别 91.3%（真实场景 94.3%、乱序 44.6%）</dd></dl>
+    <div class="u26-block"><b>Why it matters</b><p>It puts an interactive world model into a browser on consumer hardware, with a pipeline small enough to read. For teams that want to see how a world model responds to actions and where its memory drifts, this is a sample you can open and inspect in a browser.</p></div>
+    
+    <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>It knows only four fixed worlds and cannot generate new ones from a prompt or image; 256×256 output is painterly, long flights drift, and climb/dive are followed less well than turning; there is no score, collision or goal. All figures are the authors' own, not independently reproduced. This site only links the official model card and project page, copying neither weights nor video.</p></div>
+    <p class="u26-src">Sources：<a href="https://huggingface.co/udgamlabs/TinyRealm-45M" rel="noopener" target="_blank">Hugging Face model card (official)</a> · <a href="https://senrama.com/articles/news/tinyrealm-45m-browser-world-model-webgpu" rel="noopener" target="_blank">Senrama report (12-02, cites model card)</a></p>
+  </article><article class="u26-card" id="demos-seedance-space">
+    <div class="u26-meta"><span class="u26-badge">2026-12-02</span><span class="u26-tag">Immersive video / official demo</span></div>
+    <h2>Seedance Space: generate an immersive world from one sentence</h2>
+    <p class="u26-p">ByteDance Seed introduced Seedance Space on the PICO Space Pro China product page on 2 December: officially called "the world's first immersive video generation model", built on Seedance 2.5, producing 180° binocular stereoscopic video with centre 16K-class projection and spatial audio based on visual understanding; the creation tool is PICO Story. This site only links the official product page, copying no video.</p>
+    <dl class="u26-dl"><dt>Official name</dt><dd>Seedance Space（不是 "Space VR"，也不是 "3D 空间模型"）</dd><dt>Form</dt><dd>180° 沉浸画幅；双目独立成像；中心 16K 级 FW-EAC 前加权投影</dd><dt>Audio</dt><dd>基于视觉理解的空间音频</dd><dt>Tool</dt><dd>PICO Story（基于 Seedance Space 的沉浸视频生成工具）</dd><dt>Source</dt><dd>PICO Space Pro 中国产品页（12-02 实抓）</dd></dl>
+    <div class="u26-block"><b>Why it matters</b><p>It pushes video generation from "watch on a screen" to "step inside with a headset", with a verifiable name and capability boundary on the official page. For teams tracking immersive content production, it is a clear December product node.</p></div>
+    
+    <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The official page is marketing copy, not an API spec: no published model ID, API, unit price or rate limit. It does not describe a 360° explorable world, a mesh or Gaussian world, or Seedance 3.0; the headset's "binocular 8K-class Micro-OLED" is hardware, not model output. Social captions such as "Space VR" are not on the official page. This site records what the official page actually says and does not treat second-hand labels as official.</p></div>
+    <p class="u26-src">Sources：<a href="https://www.pico.cn/space-pro" rel="noopener" target="_blank">PICO Space Pro China product page (official)</a> · <a href="https://blog.sandbase.ai/seedance-space-whats-official-2026" rel="noopener" target="_blank">SandBase line-by-line verification (12-02)</a></p>
+  </article><article class="u26-card" id="demos-genie-4">
 <div class="u26-meta"><span class="u26-badge">2026-11-18</span><span class="u26-tag">Official demo / 1</span></div>
 <h2>Genie 4: edit a world live in the browser</h2>
 <p class="u26-p">Google DeepMind opened Genie 4 to eligible Google AI Ultra subscribers: change weather, add characters or move the camera in a running world with natural language; native audio for the first time; a Project Genie agent builds worlds through conversation, and a community gallery publishes and remixes them. Official page linked; no video copied.</p>
