@@ -162,7 +162,23 @@
 <p class="u26-note">Fifteen run embedded or hosted here; 360 link back to the author or the official page. Repos or pages with no declared licence are linked only, never fully copied.</p>
 </div></section>
 <section class="u26-section"><div class="container">
-<div class="u26-grid"><article class="u26-card" id="demos-tinyrealm-45m">
+<div class="u26-grid"><article class="u26-card" id="demos-golden-line">
+    <div class="u26-meta"><span class="u26-badge">2026-12-02</span><span class="u26-tag">Browser piece / WebGPU</span></div>
+    <h2>The Golden Line: a 1.8 MB page, entirely generated in code</h2>
+    <p class="u26-p">A browser piece released on wavedash on 2 December: an endless steam train ride from golden hour into dusk, past wheat fields, lakes, tunnels and a stone viaduct, with the lights coming on. Train, land, trees, water, sky, steam, sound and interface are all made in code — no image files, 3D models or recordings.</p>
+    <dl class="u26-dl"><dt>Tech</dt><dd>three.js on WebGPU，单个 1.8MB 页面</dd><dt>Released</dt><dd>2026-12-02；团队 prasenx</dd><dt>Controls</dt><dd>C 驾驶室、D 导演模式、1–5 五个机位、W/S 加减速、H 拍照、M 声音</dd><dt>Requires</dt><dd>桌面 GPU 上的新版 Chrome / Edge；首次加载约 10 秒生成世界</dd></dl>
+    <div class="u26-block"><b>Why it matters</b><p>It pushes one extreme of WebGPU work: zero external assets, with geometry, materials, lighting and sound generated at runtime. For anyone interested in where "code as artwork" stops, it is an.openable example with switchable cameras.</p></div>
+    <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The piece requires WebGPU and a desktop GPU; phones and low-memory devices cannot run it fully, and first load takes about 10 seconds. This site only links to the official page — no embedding, no asset copying and no quality rating of its visual style.</p></div>
+    <p class="u26-src">Sources：<a href="https://wavedash.com/games/the-golden-line" rel="noopener" target="_blank">wavedash official piece page</a></p>
+  </article><article class="u26-card" id="demos-stellata">
+    <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Browser piece / data visualisation</span></div>
+    <h2>Stellata: fly through 980,000 real stars in the browser</h2>
+    <p class="u26-p">Stellata v7.2.10, published to Zenodo on 1 December, puts nearly 980,000 real objects into a browser-based 3D universe you can fly through: Solar System planets and moons, hundreds of thousands of nearby stars and multiple systems, interstellar dust and molecular clouds, the Milky Way and nearby galaxies.</p>
+    <dl class="u26-dl"><dt>Scale</dt><dd>约 980,000 个天体；每个位置来自已发表天文观测</dd><dt>Rendering</dt><dd>WebGPU，浏览器免安装；真彩色与真实视亮度</dd><dt>Version</dt><dd>v7.2.10；2026-12-01；Zenodo 记录含 20.8MB 归档</dd><dt>Code</dt><dd>GitHub alexmensch/stellata；Zenodo 条目含引用元数据</dd></dl>
+    <div class="u26-block"><b>Why it matters</b><p>It deliberately avoids procedural filler: every object’s position comes from published observations, shown in true colour and apparent brightness. It is a clean case for separating data-driven visualisation from generative worlds — useful when discussing what a piece claims about reality.</p></div>
+    <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>This is astronomical data visualisation, not AI-generated content and not one of the site’s AI pieces; it is listed on the demos site because it is a directly flyable browser work. Its scope follows published observations, so object counts change between versions.</p></div>
+    <p class="u26-src">Sources：<a href="https://sandbox.zenodo.org/records/652971" rel="noopener" target="_blank">Zenodo v7.2.10 record</a> · <a href="https://github.com/alexmensch/stellata" rel="noopener" target="_blank">alexmensch/stellata official repo</a></p>
+  </article><article class="u26-card" id="demos-tinyrealm-45m">
     <div class="u26-meta"><span class="u26-badge">2026-12-02</span><span class="u26-tag">World model / browser</span></div>
     <h2>TinyRealm-45M: an open world model you can fly in a browser</h2>
     <p class="u26-p">Udgam Labs released TinyRealm-45M on 2 December: a ~45M-parameter world model shipping four flyable worlds in one 92.4MB ONNX file, generating 256×256 frames at about 20 fps through WebGPU in desktop Chrome/Edge, fully offline and under Apache-2.0. A browser demo is available on the official project page.</p>
